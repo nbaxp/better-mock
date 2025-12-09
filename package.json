@@ -1,0 +1,20 @@
+{
+    "name": "nbaxp-better-mock",
+    "description": "better mock 0.3.7 with fetch fixed",
+    "version": "0.3.7",
+    "author": {
+        "name": "nbaxp",
+        "email": "76527413@qq.com"
+    },
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/nbaxp/better-mock.git"
+    },
+    "keywords": [
+        "mock",
+        "mock.js",
+        "better mock"
+    ],
+    "license": "MIT"
+}
