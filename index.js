@@ -7858,7 +7858,8 @@ var handler$1 = {
       // #24 [Window Firefox 30.0 引用 占位符 抛错](https://github.com/nuysoft/Mock/issues/24)
       // [BX9056: 各浏览器下 window.eval 方法的执行上下文存在差异](http://www.w3help.org/zh-cn/causes/BX9056)
       // 应该属于 Window Firefox 30.0 的 BUG
-      params = eval('(function(){ return [].splice.call(arguments, 0 ) })(' + paramsInput + ')');
+      // params = eval('(function(){ return [].splice.call(arguments, 0 ) })(' + paramsInput + ')');
+      params = (0, eval)('(function(){ return [].splice.call(arguments, 0 ) })(' + paramsInput + ')');
     }
     catch (error) {
       // 2. 如果失败，先使用 `[]` 包裹，用 JSON.parse 尝试解析
